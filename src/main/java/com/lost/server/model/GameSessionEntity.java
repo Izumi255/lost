@@ -1,0 +1,45 @@
+package com.lost.server.model;
+
+import java.time.LocalDateTime;
+
+public class GameSessionEntity {
+
+    private Long id;
+
+    private String sessionCode;
+
+    private Long hostPlayerId;
+
+    private int maxPlayers = 4;
+
+    private String status = "WAITING";
+
+    private int currentLevel = 1;
+
+    private LocalDateTime createdAt = LocalDateTime.now();
+
+    public GameSessionEntity() {}
+
+    // Getters & Setters
+    public Long getId() { return id; }
+    public void setId(Long id) { this.id = id; }
+
+    public String getSessionCode() { return sessionCode; }
+    public void setSessionCode(String sessionCode) { this.sessionCode = sessionCode; }
+
+    public Long getHostPlayerId() { return hostPlayerId; }
+    public void setHostPlayerId(Long hostPlayerId) { this.hostPlayerId = hostPlayerId; }
+
+    public int getMaxPlayers() { return maxPlayers; }
+    public void setMaxPlayers(int maxPlayers) { this.maxPlayers = maxPlayers; }
+
+    public String getStatus() { return status; }
+    public void setStatus(String status) { this.status = status; }
+
+    public int getCurrentLevel() { return currentLevel; }
+    public void setCurrentLevel(int currentLevel) { this.currentLevel = currentLevel; }
+
+    public LocalDateTime getCreatedAt() { return createdAt; }
+    public void setCreatedAt(LocalDateTime createdAt) { this.createdAt = createdAt; }
+}
+

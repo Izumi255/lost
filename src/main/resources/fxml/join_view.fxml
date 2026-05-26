@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" styleClass="root" stylesheets="@../css/style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.lost.client.controller.JoinViewController">
+   <children>
+      <VBox alignment="CENTER" layoutX="200.0" layoutY="100.0" spacing="20.0" styleClass="menu-panel" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="200.0" AnchorPane.rightAnchor="200.0" AnchorPane.topAnchor="100.0">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="title-text" text="JOIN GAME" />
+            <VBox spacing="5.0" maxWidth="400">
+               <children>
+                  <Label text="Host IP Address:" />
+                  <TextField fx:id="ipField" promptText="e.g. 192.168.1.5" />
+               </children>
+            </VBox>
+            <Button fx:id="connectButton" mnemonicParsing="false" onAction="#onConnect" text="CONNECT" />
+            <Button fx:id="backButton" mnemonicParsing="false" onAction="#onBack" text="BACK" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

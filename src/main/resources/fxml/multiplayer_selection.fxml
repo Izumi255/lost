@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" styleClass="root" stylesheets="@../css/style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.lost.client.controller.MultiplayerSelectionController">
+   <children>
+      <VBox alignment="CENTER" layoutX="200.0" layoutY="100.0" spacing="20.0" styleClass="menu-panel" AnchorPane.bottomAnchor="100.0" AnchorPane.leftAnchor="200.0" AnchorPane.rightAnchor="200.0" AnchorPane.topAnchor="100.0">
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" styleClass="title-text" text="MULTIPLAYER" />
+            <Button mnemonicParsing="false" onAction="#onHost" text="HOST GAME" />
+            <Button mnemonicParsing="false" onAction="#onJoin" text="JOIN GAME" />
+            <Button fx:id="backButton" mnemonicParsing="false" onAction="#onBack" text="BACK" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

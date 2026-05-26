@@ -1,0 +1,26 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+target/
+*.class
+out-test/
+dist-test/
+
+# Data
+data/
+lost_save.properties
+*.log
+
+# Teacher Repository
+teacher_repo/
+
+# Heavy Assets
+src/main/resources/assets/music/*.mp3
+*.mp3
